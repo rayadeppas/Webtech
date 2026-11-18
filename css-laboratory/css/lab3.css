@@ -1,0 +1,30 @@
+body {
+    background-color:aliceblue;
+}
+
+h1 {
+    font: 32px dark blue;
+    text-align: center;
+}
+
+h1 h2 {
+    font: 22px dark green;
+}
+
+p {
+    font: 16px;
+    line-height: 1.6;
+}
+
+ul {
+    line-height: 1;
+}
+
+a {
+    color: blue;
+}
+
+a:hover {
+    cursor: pointer;
+    color: black;
+}
